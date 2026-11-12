@@ -193,14 +193,6 @@ assign [class="Signal"] $ws9
 for_window [class="Google-chrome"] move to workspace $ws3
 for_window [class="Spotify"] move to workspace $ws10
 
-# Assign workspaces to specific screens
-workspace 1 output DP-0
-workspace 2 output DVI-0
-workspace 3 output DVI-0
-workspace 8 output DVI-0
-workspace 9 output DVI-0
-workspace 10 output DVI-0
-
 # Use pactl to adjust volume in PulseAudio.
 set $refresh_i3status killall -SIGUSR1 i3status
 bindsym XF86AudioRaiseVolume exec "pactl set-sink-volume @DEFAULT_SINK@ +5%"

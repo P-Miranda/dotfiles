@@ -47,7 +47,7 @@ vim.api.nvim_create_autocmd(
 vim.api.nvim_create_autocmd(
     {"BufRead","BufNewFile"},
     {
-        pattern ={ '*.v', '*.vh', '*.sv', '*.vs', '*.vt' },
+        pattern ={ '*.v', '*.vh', '*.sv', '*.vs', '*.vt', '*.p' },
         command = "set filetype=verilog",
         group = filetype_augroup
     }
