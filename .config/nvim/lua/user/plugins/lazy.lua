@@ -72,21 +72,11 @@ return require('lazy').setup({
         build = "cargo build --release",
         dependencies = {
             "rafamadriz/friendly-snippets",
-            "giuxtaposition/blink-cmp-copilot",
         },
         opts = {
             keymap = { preset = 'default' },
             sources = {
-                default = { 'lsp', 'snippets', 'copilot', 'buffer', 'path'},
-                providers = {
-                    copilot = {
-                        name = 'copilot',
-                        module = 'blink-cmp-copilot',
-                        score_offset = -2, -- snippets > copilot > buffer
-                        async = true,
-                    },
-                    path = { score_offset = -4 } -- buffer > path
-                },
+                default = { 'lsp', 'snippets', 'buffer', 'path'},
             },
             completion = { menu = { draw = { columns = { { "label", "label_description", gap = 1 }, { "kind" } }}}},
         },
@@ -171,17 +161,5 @@ return require('lazy').setup({
         "ellisonleao/gruvbox.nvim",
         lazy = false,
     },
-
-    -- Copilot
-    {
-        "zbirenbaum/copilot.lua",
-        cmd = "Copilot",
-        event = "InsertEnter",
-    },
-    -- {
-    --     "zbirenbaum/copilot-cmp",
-    --     dependencies = { "copilot.lua" },
-    -- },
-    --
 
 })
